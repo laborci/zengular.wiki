@@ -1,4 +1,3 @@
 # Zengular
 
-"a js framework without magic"
-
+javascript ui framework: mágia nélkül
