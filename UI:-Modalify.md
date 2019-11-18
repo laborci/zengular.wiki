@@ -50,7 +50,36 @@ Három fontos szekciót különböztetünk meg a modálban:
 
 > gombokat szokás ide tenni, használhatod a primary, success, info, warning, danger osztályokat
 
-# Példányosítás
+## Példányosítás
 
+```
+Brick.modalify(data=false, onClose=null);
+```
 
+Amennyiben a data-ban nem `false` értéket adsz át, akkor a modal meg is fog jelenni. Az onClose callback-ban megadhatod, hogy a modalod bezárásakor milyen egyéb kódok fussanak. 
 
+```js
+MyModal.modalify()
+```
+
+## Megjelenítés
+
+```js
+let modal = MyModal.modalify();
+modal.show(someData);
+```
+
+Akár példányosításkor jeleníted meg, vagy külön hívod a show metódust, a kapott adatokat a brick render metódusát hívva kapja a modal ablakod, így a renderelési procedúrába ugyanúgy kerülnek be az adatok, mint a sima brickek esetében.
+
+## Bezárás
+
+```js
+onRender(){
+  this.$$('close').listen('click', ()=>this.close());
+}
+```
+Ez bezárja az ablakot (mindenképpen!). Először meghívja az onClose metódust, ha volt, bezárja az ablakot (400ms alatt), és egy promise-al tér vissza.
+
+## Shake
+
+Hibás adatok megadása esetén meg tudod rázni az ablakot a `shake` metódus meghívásával.
