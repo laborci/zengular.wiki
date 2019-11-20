@@ -41,6 +41,21 @@ var myRequset = Ajax.upload(url, data = null, files=null, onProgress = null)
 
 Alapvetően a konstruktorokban az onProgress esemény kezelését valósíthatod meg. Amennyiben több eseménykezelőt fűznél az `XMLHttpRequest` objektumodhoz, akkor a példányosítás után visszakapott `Ajax` objektum `xhr` tulajdonságához (ami egy `XMLHttpRequest`) fűzheted hozzá azokat.
 
+## Módosítók
+
+```js
+request.timeout(ms);
+```
+
+beállíthatod a request timeoutot.
+
+```js
+request.header(key, value);
+request.headers({key:value});
+```
+
+extra header-t fűzhetsz a requestedhez.
+
 ## Válasz
 
 A válaszok egytől-egyig `Promise`-szal térnek vissza, ami resolve argumentumként az `XMLHttpRequest` objektumot adja vissza.
