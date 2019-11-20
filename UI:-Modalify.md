@@ -50,6 +50,13 @@ Három fontos szekciót különböztetünk meg a modálban:
 
 > gombokat szokás ide tenni, használhatod a primary, success, info, warning, danger osztályokat
 
+## Stílus
+
+Fontos tudnod, hogy a modalify, az általad beállított brick tag-et kiegészíti (prepend) `modal--` stringgel. Így például a fent deklarált modal stylesheetjében a következő módon kell hivatkozd a brickedet: `[is=modal--my-modal]`.
+
+A twig-ben a modalod kinézetéhez használhatod a modalify osztályt, de írhatsz saját megjelenést is. 
+
+
 ## Példányosítás
 
 ```
