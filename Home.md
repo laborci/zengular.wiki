@@ -20,19 +20,20 @@ javascript framework - mágia nélkül
 
  - [Router](/laborci/zengular/wiki/Router)
 
+## UI
 
-[UI](https://www.npmjs.com/package/zengular-ui)
+[npm](https://www.npmjs.com/package/zengular-ui)
 
 `npm install --save zengular-ui`
 
-- overlay
-- notification
-- modalify
-- contextmenu
+- [Overlay](https://github.com/laborci/zengular/wiki/UI:-Overlay)
+- [Notification](https://github.com/laborci/zengular/wiki/UI:-Notification)
+- [Modalify](https://github.com/laborci/zengular/wiki/UI:-Modalify)
+- Context Menu
 
-[Util](https://www.npmjs.com/package/zengular-util)
+## Util
 
-`npm install --save zengular-util`
+`npm install --save zengular-util` [npm](https://www.npmjs.com/package/zengular-util)
 
 - ajax
 - rjson
