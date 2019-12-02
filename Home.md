@@ -33,3 +33,7 @@ javascript framework - mágia nélkül
 
 - [Ajax](/laborci/zengular/wiki/Util:-Ajax)
 - [RJson](/laborci/zengular/wiki/Util:-R-Json)
+
+## Z-Build
+
+`npm install --save zengular-build` [npm](https://www.npmjs.com/package/zengular-build)
