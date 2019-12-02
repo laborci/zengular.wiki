@@ -24,9 +24,9 @@ Ha nem egyesével szeretnéd felépíteni a routingot a `listen` metódus hívog
 
 ```
 router.setup({
-  "index" => new Route("/", args=>{...}),
-  "articles" => new Route("/articles", args=>{...}),
-  "article" => new Route("/article/{id}", args=>{...})
+  "index": new Route("/", args => {...} ),
+  "articles": new Route("/articles", args => {...} ),
+  "article": new Route("/article/{id}", args => {...} )
 });
 ```
 
@@ -47,7 +47,7 @@ A route kezelője. A handler megkapja az argumentumokat és a teljes url-t is pa
 névvel láthatod el a route-odat, így később könnyen hivatkozhatsz rá.
 
 ```
-router.listen('/article/{id}', args=>{...}).as('article');
+router.listen('/article/{id}', args => {...} ).as('article');
 console.log(router.routes['article']);
 ```
 ## go(args)
@@ -62,10 +62,19 @@ Az adott route-hoz legenerálja az url-t - felhasználva az args objektumban kap
 import {Route} from "zengular-router";
 
 let routes = {
-  "index" => new Route("/"),
-  "articles" => new Route("/articles"),
-  "article" => new Route("/article/{id}")
+  "index": new Route("/"),
+  "articles": new Route("/articles"),
+  "article": new Route("/article/{id}")
 }
+
+// vagy amennyiben csak a fentieknek megfelelően csak a patternekkel hozod létre a route-ot, nem kell példányosítanod, azt a rendszer később megteszi neked így a route-jaidat megadhatod a következőképpen is:
+
+let routes = {
+  "index": "/",
+  "articles": "/articles",
+  "article": "/article/{id}"
+}
+
 export default routes;
 ```
 
@@ -80,9 +89,9 @@ import {routes} from "./routes";
 router.setup(routes);
 
 // A route-ok nevét az IDE ismerni fogja!
-routes.index.setHandler(args=>{...});
-routes.articles.setHandler(args=>{...});
-routes.article.setHandler(args=>{...});
+routes.index.setHandler( args => {...} );
+routes.articles.setHandler( args => {...} );
+routes.article.setHandler( args => {...} );
 ```
 
 ## Navigálás egy route-ra
