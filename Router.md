@@ -67,7 +67,11 @@ let routes = {
   "article": new Route("/article/{id}")
 }
 
-// vagy amennyiben csak a fentieknek megfelelően csak a patternekkel hozod létre a route-ot, nem kell példányosítanod, azt a rendszer később megteszi neked így a route-jaidat megadhatod a következőképpen is:
+// vagy amennyiben csak a fentieknek példának
+// megfelelően csak a patternekkel hozod létre
+// a route-okat, akkor nem kell példányosítanod,
+// azt a rendszer később megteszi neked így a
+// route-jaidat megadhatod a következőképpen is:
 
 let routes = {
   "index": "/",
