@@ -7,14 +7,19 @@ javascript framework - mágia nélkül
 
 `npm install --save zengular`
 
-- [application](/laborci/zengular/wiki/Core:-Application)
-- [brick](/laborci/zengular/wiki/Core:-Brick)
-- app event
-- finder
+- [Application](/laborci/zengular/wiki/Core:-Application)
+- [Brick](/laborci/zengular/wiki/Core:-Brick)
+- [App events](/laborci/zengular/wiki/Core:-App-Events)
+- [Finder](/laborci/zengular/wiki/Core:-Finder)
 
-[Router](https://www.npmjs.com/package/zengular-router)
+## Routing
+
+[npm](https://www.npmjs.com/package/zengular-router)
 
 `npm install --save zengular-router`
+
+ - [Router](/laborci/zengular/wiki/Router)
+
 
 [UI](https://www.npmjs.com/package/zengular-ui)
 
