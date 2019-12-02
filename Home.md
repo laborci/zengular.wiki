@@ -1,3 +1,3 @@
 # Zengular
 
-javascript ui framework: mágia nélkül
+javascript framework - mágia nélkül
