@@ -1,11 +1,11 @@
 # Notification
 
 Ha notificationöket szeretnél, nincs más dolgod, minthogy a html kódban a body alján elhelyezel egy z-notification bricket.
-```
+```html
 <div is="z-notification"></div>
 ```
 A bricked regisztrálja önmagát és ezt követően egyszerűen megjeleníthetetsz egy új notification-t az alábbi módon:
-```
+```js
 ZengularNotification.show(ZengularNotification.style.danger, "fal fa-user", "hello", 10);
 ```
 
