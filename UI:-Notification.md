@@ -6,7 +6,12 @@ Ha notificationöket szeretnél, nincs más dolgod, minthogy a html kódban a bo
 ```
 A bricked regisztrálja önmagát és ezt követően egyszerűen megjeleníthetetsz egy új notification-t az alábbi módon:
 ```js
-ZengularNotification.show(ZengularNotification.style.danger, "fal fa-user", "hello", 10);
+ZengularNotification.show(
+  ZengularNotification.style.danger, 
+  "fal fa-user", 
+  "hello", 
+  10
+);
 ```
 
 `show(style, icon, message, timeout = 5)`
