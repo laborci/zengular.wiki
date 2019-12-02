@@ -71,6 +71,8 @@ export default routes;
 
 ## Handlerek hozzáadása
 
+tipikusan a gyökér applikációban.
+
 ```
 import {router} from "zengular-router";
 import {routes} from "./routes";
