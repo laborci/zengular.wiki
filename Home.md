@@ -3,6 +3,7 @@
 javascript framework - mágia nélkül
 
 [Core](https://www.npmjs.com/package/zengular)
+
 `npm install --save zengular`
 
 - application
@@ -11,9 +12,11 @@ javascript framework - mágia nélkül
 - finder
 
 [Router](https://www.npmjs.com/package/zengular-router)
+
 `npm install --save zengular-router`
 
 [UI](https://www.npmjs.com/package/zengular-ui)
+
 `npm install --save zengular-ui`
 
 - overlay
@@ -22,6 +25,7 @@ javascript framework - mágia nélkül
 - contextmenu
 
 [Util](https://www.npmjs.com/package/zengular-util)
+
 `npm install --save zengular-util`
 
 - ajax
