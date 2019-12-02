@@ -22,7 +22,7 @@ A body-ra fűz egy kettintás eseménykezelőt, ami akkor fut le, ha olyan eleme
 
 Ha nem egyesével szeretnéd felépíteni a routingot a `listen` metódus hívogatásával, hanem egy objektumba szervezed a route-okat, akkor azt az objektumot átadva a setupnak, egy hívással felparaméterezheted a router-t.
 
-```
+```js
 router.setup({
   "index": new Route("/", args => {...} ),
   "articles": new Route("/articles", args => {...} ),
@@ -46,7 +46,7 @@ A route kezelője. A handler megkapja az argumentumokat és a teljes url-t is pa
 
 névvel láthatod el a route-odat, így később könnyen hivatkozhatsz rá.
 
-```
+```js
 router.listen('/article/{id}', args => {...} ).as('article');
 console.log(router.routes['article']);
 ```
@@ -58,7 +58,7 @@ Az adott route-hoz legenerálja az url-t - felhasználva az args objektumban kap
 
 ## Route-ok definiálása egy külön fáljban, handler-ek nékül:
 
-```
+```js
 import {Route} from "zengular-router";
 
 let routes = {
@@ -86,7 +86,7 @@ export default routes;
 
 tipikusan a gyökér applikációban.
 
-```
+```js
 import {router} from "zengular-router";
 import {routes} from "./routes";
 
@@ -100,7 +100,7 @@ routes.article.setHandler( args => {...} );
 
 ## Navigálás egy route-ra
 
-```
+```js
 import {routes} from "./routes";
 
 routes.article.go({id: articleId});
