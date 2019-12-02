@@ -7,8 +7,8 @@ javascript framework - mágia nélkül
 
 `npm install --save zengular`
 
-- application
-- brick
+- [application](/laborci/zengular/wiki/Core:-Application)
+- [brick](/laborci/zengular/wiki/Core:-Brick)
 - app event
 - finder
 
