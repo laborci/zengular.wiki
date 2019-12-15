@@ -116,7 +116,7 @@ buttonFinder.filter('[data-valid=no]').node.style.color = "red";
 ## Esemény kezelés
 
 ```js
-listen(events, handler);
+listen(events, handler, debounce = 0);
 ```
 
 A finder használatával könnyen tudsz eseménykezelőt kötni az egyes elemeidre a `listen` metóduson keresztül:
